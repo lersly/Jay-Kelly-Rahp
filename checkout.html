@@ -12,7 +12,7 @@
     <header class="navbar">
         <div class="container">
             <a href="index.html" class="logo">JKR</a>
-            <nav class="nav-links">
+            <nav class="nav-links" id="navbarContent">
                 <a href="index.html#home" class="nav-link">Home</a>
                 <a href="index.html#music" class="nav-link">Music</a>
                 <a href="index.html#videos" class="nav-link">Videos</a>
@@ -24,11 +24,11 @@
                     <span id="cart-count" class="cart-count">0</span>
                 </a>
             </nav>
-            <div class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+            <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-controls="navbarContent" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
         </div>
         <div class="mobile-menu-overlay"></div>
     </header>
